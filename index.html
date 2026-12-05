@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Dentaire Neo Pro | Panel Clínico</title>
+  
+  <!-- Ícono oficial para iPhone / iPad / Android (Agregar a pantalla de inicio) -->
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/zBCXmZq2/IMG-20261201-174502.jpg">
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/zBCXmZq2/IMG-20261201-174502.jpg">
+  
+  <!-- Configuración de App Pantalla Completa en iOS y Android -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dentaire Neo Pro">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0f766e">
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background-color: #0f766e;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="camera; microphone; clipboard-write; fullscreen"></iframe>
+
+  <script>
+    // Pega aquí tu enlace largo de Google Apps Script (el que termina en /exec)
+    var urlGoogleScript = "https://script.google.com/macros/s/AKfycby-r0nNgpcRGtXLie88ycgbBQJ9p4X8T-WSlzaiGv5e0FGiaPgd3K3MhSsgo--VCefmOw/exec";
+    
+    // Pasa automáticamente cualquier parámetro (ej. ?vista=bot) desde tu dominio hacia Google Apps Script
+    var parametros = window.location.search;
+    document.getElementById("appFrame").src = urlGoogleScript + parametros;
+  </script>
+</body>
+</html>
